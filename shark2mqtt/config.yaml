@@ -35,7 +35,7 @@ options:
 schema:
   shark_username: email
   shark_password: password
-  shark_region: list(us|eu)
+  shark_region: list(us|eu|apac)
   shark_household_id: str?
   use_supervisor_mqtt_service: bool
   mqtt_host: str?
