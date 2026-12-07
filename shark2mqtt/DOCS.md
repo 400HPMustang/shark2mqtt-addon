@@ -22,7 +22,7 @@ If you want to use your own broker or manually configured credentials, turn off 
 
 Optional Shark settings:
 
-- `shark_region`: `us` or `eu`
+- `shark_region`: `us`, `eu` or `apac`
 - `shark_household_id`: leave blank unless you need to force a household ID
 
 Other options:
