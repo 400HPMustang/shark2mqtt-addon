@@ -13,8 +13,9 @@ configuration:
   shark_region:
     name: Region
     description: >-
-      Your SharkNinja account region. US is the default. EU support is
-      included but untested.
+      Your SharkNinja account region. US is the default.
+      EU and APAC regions are also supported. APAC accounts
+      use the Skegox backend exclusively and do not support Ayla.
   shark_household_id:
     name: Household ID (optional)
     description: >-
