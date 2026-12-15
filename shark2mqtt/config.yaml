@@ -1,5 +1,5 @@
 name: Shark2MQTT
-version: "1.0.13"
+version: "1.0.14"
 slug: shark2mqtt
 description: Bridge SharkNinja robot vacuums to Home Assistant via MQTT autodiscovery.
 url: https://github.com/400HPMustang/shark2mqtt-addon
@@ -35,7 +35,7 @@ options:
 schema:
   shark_username: email
   shark_password: password
-  shark_region: list(us|eu)
+  shark_region: list(us|eu|apac)
   shark_household_id: str?
   use_supervisor_mqtt_service: bool
   mqtt_host: str?
